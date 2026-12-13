@@ -1,0 +1,11 @@
+# Arquivos compilados do Maven
+target/
+**/target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Sistema
+.DS_Store
